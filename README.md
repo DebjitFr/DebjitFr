@@ -18,6 +18,10 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 - 🧰 **Tools** — small, sharp utilities people actually use
 - 🌐 **Web** — fast, minimal, brutalist sites and dashboards
 
+### 🚀 Projects
+
+- 🛍️ **[SaveDu](https://savedu.in)** — streetwear & fashion lookbook
+
 ### ⚙️ Stack
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
@@ -54,7 +58,7 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 
 ### 🔗 Find me
 
-- 🛍️ [SaveDu](https://savedu.in) — streetwear lookbook I run
+- 🌐 [debjit.xyz](https://debjit.xyz) — my website
 - 📸 [Instagram](https://www.instagram.com/debjitfr/)
 - 🐦 [X](https://x.com/Debjitfr)
 - 💼 [LinkedIn](https://www.linkedin.com/in/debjit-mondal-7b842a456)
