@@ -56,9 +56,11 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 
 - 🛍️ [SaveDu](https://savedu.in) — streetwear lookbook I run
 - 📸 [Instagram](https://www.instagram.com/debjitfr/)
-- 🐦 [X](https://x.com/debjit59q)
-- 💼 [LinkedIn](https://www.linkedin.com/in/the-hidden-repo-907b9044b/)
+- 🐦 [X](https://x.com/Debjitfr)
+- 💼 [LinkedIn](https://www.linkedin.com/in/debjit-mondal-7b842a456)
 - 🧑‍💻 [Fiverr](https://www.fiverr.com/debjitfr) — Python automation gigs
+- ✈️ [Telegram](https://t.me/DebjitFr)
+- 📧 [debjitfr@gmail.com](mailto:debjitfr@gmail.com)
 
 <div align="center">
 
