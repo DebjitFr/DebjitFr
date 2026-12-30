@@ -57,7 +57,7 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 - 🌐 [debjit.xyz](https://debjit.xyz) — my website
 - 📸 [Instagram](https://www.instagram.com/debjitfr/)
 - 🐦 [X](https://x.com/Debjitfr)
-- 💼 [LinkedIn](https://www.linkedin.com/in/debjit-mondal-7b842a456)
+- 💼 [LinkedIn](https://www.linkedin.com/in/debjit-m-7b842a456)
 - 🧑‍💻 [Fiverr](https://www.fiverr.com/debjitfr) — Python automation gigs
 - ✈️ [Telegram](https://t.me/DebjitFr)
 - 📧 [debjitfr@gmail.com](mailto:debjitfr@gmail.com)
