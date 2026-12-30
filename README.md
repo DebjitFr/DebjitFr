@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=I+build+tools+nobody+asked+for.;Python+%E2%80%A2+Games+%E2%80%A2+Automation;Building+in+public,+one+ship+at+a+time." alt="Typing SVG" /></a>
 
-**Debjit Mondal** · Kolkata, India 🇮🇳
+**Debjit** · Kolkata, India 🇮🇳
 Solo builder — software, games and automation. No 9-to-5, just shipping.
 
 </div>
