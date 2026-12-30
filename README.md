@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🔑 The Hidden Repo
+# DebjitFr
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=I+build+tools+nobody+asked+for.;Python+%E2%80%A2+Games+%E2%80%A2+Automation;Unlocking+one+repo+at+a+time." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=I+build+tools+nobody+asked+for.;Python+%E2%80%A2+Games+%E2%80%A2+Automation;Building+in+public,+one+ship+at+a+time." alt="Typing SVG" /></a>
 
 **Debjit Mondal** · Kolkata, India 🇮🇳
 Solo builder — software, games and automation. No 9-to-5, just shipping.
@@ -55,7 +55,7 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 ### 🔗 Find me
 
 - 🛍️ [SaveDu](https://savedu.in) — streetwear lookbook I run
-- 📸 [Instagram](https://www.instagram.com/thehiddenrepo/) — The Hidden Repo
+- 📸 [Instagram](https://www.instagram.com/debjitfr/)
 - 🐦 [X](https://x.com/debjit59q)
 - 💼 [LinkedIn](https://www.linkedin.com/in/the-hidden-repo-907b9044b/)
 - 🧑‍💻 [Fiverr](https://www.fiverr.com/debjitfr) — Python automation gigs
@@ -64,6 +64,6 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 
 ![Profile views](https://komarev.com/ghpvc/?username=DebjitFr&color=000000&style=flat-square&label=PROFILE+VIEWS)
 
-*The repo was never hidden. You just had to look.* 🔑
+*Built by Debjit. Shipped, not promised.*
 
 </div>
