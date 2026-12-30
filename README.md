@@ -18,10 +18,6 @@ Solo builder — software, games and automation. No 9-to-5, just shipping.
 - 🧰 **Tools** — small, sharp utilities people actually use
 - 🌐 **Web** — fast, minimal, brutalist sites and dashboards
 
-### 🚀 Projects
-
-- 🛍️ **[SaveDu](https://savedu.in)** — streetwear & fashion lookbook
-
 ### ⚙️ Stack
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
